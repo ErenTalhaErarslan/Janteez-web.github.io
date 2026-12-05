@@ -1,0 +1,131 @@
+﻿<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <base href="/">
+  <title>Ürün Detayı | JANTEEZ</title>
+  <meta name="description" content="JANTEEZ teknik jant detayları, uyumluluk ölçüleri ve sepete ekleme.">
+  <link rel="icon" type="image/png" href="assets/logo/icon.png">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="main-header">
+    <div class="container header-container">
+      <a href="/anasayfa/" class="brand-logo-area">
+        <img src="assets/logo/janteez-logo.png" alt="JANTEEZ Logo" class="site-logo">
+      </a>
+
+      <nav class="site-nav" id="siteNav">
+        <a href="/anasayfa/" class="site-nav-link">Ana Sayfa</a>
+        <a href="/tum-jantlar/" class="site-nav-link active">Tüm Jantlar</a>
+        <a href="/manifesto/" class="site-nav-link">Manifesto</a>
+        <a href="/iletisim/" class="site-nav-link">İletişim</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="/iletisim/" class="btn-header-cta">
+          ⚙️ Fitment Danışmanı
+        </a>
+        <button class="btn-header-cart" id="headerCartBtn" aria-label="Sepetim">
+          🛒 <span>Sepetim</span> <span class="cart-pill">0</span>
+        </button>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menü">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Sub-Feature Strip -->
+  <div class="sub-feature-strip">
+    <div class="container feature-strip-inner">
+      <div class="feature-strip-item"><span class="icon">✓</span><span>Geniş Jant Seçkisi (11+ Marka)</span></div>
+      <span class="feature-strip-divider">•</span>
+      <div class="feature-strip-item"><span class="icon">✓</span><span>Doğrulanabilir Teknik Uyumluluk</span></div>
+      <span class="feature-strip-divider">•</span>
+      <div class="feature-strip-item"><span class="icon">✓</span><span>Maslak Montaj &amp; Lazer Balans</span></div>
+      <span class="feature-strip-divider">•</span>
+      <div class="feature-strip-item"><span class="icon">✓</span><span>%100 Kusursuz Fitment Garantisi</span></div>
+    </div>
+  </div>
+
+  <!-- Product Detail Root -->
+  <main class="product-detail-page">
+    <div class="container" id="productDetailRoot">
+      <div style="text-align: center; padding: 80px 20px;">
+        <p style="color: var(--text-muted);">Ürün bilgileri yükleniyor...</p>
+      </div>
+    </div>
+
+    <!-- Related Products -->
+    <section class="related-products-section" id="relatedProductsSection" style="display: none;">
+      <div class="container">
+        <div class="section-header-centered" style="margin-bottom: 32px;">
+          <h2 class="section-heading-title">BENZER JANT MODELLERİ</h2>
+          <p class="section-heading-subtitle">Aynı segmentteki diğer yüksek mühendislik jant seçenekleri.</p>
+        </div>
+        <div class="wheels-grid" id="relatedWheelsGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="template-footer">
+    <div class="container">
+      <div class="footer-top-grid">
+        <div>
+          <img src="assets/logo/janteez-logo-disi.png" alt="JANTEEZ" style="height: 36px; margin-bottom: 14px;">
+          <p style="margin-bottom: 16px; line-height: 1.6;">
+            Seçkin jant markaları, doğrulanabilir teknik uyumluluk ve uzman montaj altyapısı. Türkiye'nin güvenilir premium jant platformu.
+          </p>
+          <p>📞 +90 (212) 800 24 24 | ✉️ info@janteez.com</p>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Müşteri Hizmetleri</h4>
+          <ul class="footer-link-list">
+            <li><a href="/manifesto/">Hakkımızda</a></li>
+            <li><a href="/manifesto/">Fitment Garantisi</a></li>
+            <li><a href="/iletisim/">Özel Sipariş Takibi</a></li>
+            <li><a href="/iletisim/">Montaj ve Balans Hizmeti</a></li>
+            <li><a href="/iletisim/">Sıkça Sorulan Sorular</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Jant Koleksiyonları</h4>
+          <ul class="footer-link-list">
+            <li><a href="/tum-jantlar/?kategori=performans">⚡ Performans Jantları</a></li>
+            <li><a href="/tum-jantlar/?kategori=premium">👑 Premium Dövme Serisi</a></li>
+            <li><a href="/tum-jantlar/?kategori=konfor">✨ Konfor &amp; Tarz Jantları</a></li>
+            <li><a href="/tum-jantlar/">Tüm Jant Modelleri (11)</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">İletişim &amp; Konum</h4>
+          <p style="margin-bottom: 10px;">Maslak Oto Sanayi 2. Kısım No: 48, Sarıyer / İstanbul</p>
+          <p style="margin-bottom: 14px;">Hafta İçi: 09:00 - 19:00<br>Cumartesi: 10:00 - 17:00</p>
+          <a href="https://wa.me/905300000000" target="_blank" style="color: var(--accent-volt); font-weight: 700;">
+            💬 WhatsApp ile Hemen Ulaşın
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom-bar">
+        <p>&copy; 2026 JANTEEZ Wheels. Tüm hakları saklıdır. janteez.com</p>
+        <div class="payment-badges">
+          <span>💳 VISA</span>
+          <span>💳 Mastercard</span>
+          <span>💳 Troy</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js?v=20261205_4"></script>
+  <script src="js/main.js?v=20261205_5"></script>
+</body>
+</html>
+
